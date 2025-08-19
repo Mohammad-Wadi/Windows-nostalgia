@@ -1,7 +1,6 @@
-/* Basic setup for the page */
 body {
-  background-color: #f0f0f0; /* A neutral background */
-  font-family: "Tahoma", sans-serif; /* The classic Windows XP font */
+  background-color: #f0f0f0; 
+  font-family: "Tahoma", sans-serif; 
   display: flex;
   justify-content: center;
   align-items: center;
@@ -9,18 +8,16 @@ body {
   margin: 0;
 }
 
-/* The main window element */
 .window {
   width: 420px;
-  background-color: #ece9d8; /* The off-white background of the window */
-  border: 3px solid #3b5998; /* Thick outer border */
-  outline: 1px solid #08246b; /* Thin inner border */
+  background-color: #ece9d8; 
+  border: 3px solid #3b5998; 
+  outline: 1px solid #08246b; 
   border-radius: 8px;
   padding: 3px;
-  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3); 
 }
 
-/* The blue title bar */
 .title-bar {
   background: linear-gradient(to right, #0055e7, #3b77e9 50%, #69a5f1);
   padding: 4px 8px;
@@ -35,7 +32,6 @@ body {
   margin: 0;
 }
 
-/* The area with the icon and message */
 .content {
   display: flex;
   align-items: center;
@@ -43,7 +39,7 @@ body {
 }
 
 .content img {
-  width: 32px; /* Correct icon size */
+  width: 32px; 
   height: 32px;
   margin-right: 15px;
 }
@@ -53,14 +49,14 @@ body {
   font-size: 13px;
 }
 
-/* The area holding the button */
+
 .button-container {
   display: flex;
-  justify-content: center; /* Center the button */
+  justify-content: center; 
   padding: 0 20px 20px;
 }
 
-/* The "Cancel" button */
+
 button {
   width: 90px;
   padding: 4px 0;
@@ -80,3 +76,4 @@ button:focus {
 button:active {
   box-shadow: inset 1px 1px 0 #808080, inset -1px -1px 0 #ffffff;
 }
+
